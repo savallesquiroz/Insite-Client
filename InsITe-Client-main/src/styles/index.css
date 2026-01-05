@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Enable dark and light themes */
+:root {
+    --color-primary: #0F4C75;
+    --color-navbar: #D0E7F9;
+    --color-navbar-hover: #b3cee3;
+    --color-banner: #dcecf8;
+    --color-background: #EAF6FF;
+    --color-foreground: #113146;
+    --color-foreground-hover: #080c0e;
+    --color-foreground-dark: #09202b;
+    --color-platform: #F6FAFD;
+    --color-platform-hover: #e3e9ed;
+    --color-button: #0F4C75;
+    --color-button-hover: #0D3D5F;
+    --color-button-text: #FFFFFF;
+    --color-muted: #A9C2D1;
+    --color-error: #D7263D;
+    --color-success: #21BF73;
+}
+
+.dark {
+    --color-primary: #3282B8;
+    --color-navbar: #0d1b29;
+    --color-navbar-hover: #09131d;
+    --color-banner: #122437;
+    --color-background: #091c38;
+    --color-foreground: #BBE1FA;
+    --color-foreground-hover: #8CB9D7;
+    --color-foreground-dark: #7FB4D4;
+    --color-platform: #103772;
+    --color-platform-hover: #0d2f60;
+    --color-button: #3b9ddf;
+    --color-button-hover: #3288bd;
+    --color-button-text: #151d22;
+    --color-muted: #1B262C;
+    --color-error: #F76E6E;
+    --color-success: #32E0C4;
+}

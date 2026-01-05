@@ -1,0 +1,21 @@
+# Node modules (installed packages)
+node_modules/
+
+# Build output
+/build/
+/dist/
+
+# Environment variables (secret keys)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode settings (optional)
+.vscode/
